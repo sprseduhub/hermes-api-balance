@@ -2,7 +2,9 @@
 
 See how much credit is left with your model provider without leaving the chat.
 
-![Balance card](docs/card.png)
+| Mini pill under the chat box | Card when you click it |
+|---|---|
+| ![Balance pill](docs/pill.png) | ![Balance card](docs/card.png) |
 
 - **Pill under the chat box** (Desktop / web app): shows the provider and balance, e.g. `Venice $5.00`. Click it for the card.
 - **Card**: current balance, used today, % left since your last top-up, a "Low soon" warning, and a Refresh button.

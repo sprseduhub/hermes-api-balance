@@ -1,0 +1,12 @@
+{
+  "name": "api-balance",
+  "label": "API Balance",
+  "description": "Live credit balance and today's usage for the model provider you are using (Venice, OpenRouter, DeepSeek).",
+  "icon": "Activity",
+  "version": "1.0.0",
+  "tab": { "path": "/api-balance", "hidden": true },
+  "slots": ["header-right", "analytics:top"],
+  "entry": "dist/index.js",
+  "css": "dist/style.css",
+  "api": "balance_api.py"
+}

@@ -1,0 +1,19 @@
+name: api-balance
+version: 1.0.0
+description: Live credit balance and today's usage for the model provider you are chatting with (Venice, OpenRouter, DeepSeek), as a pill under the chat box and a card on the dashboard.
+author: sprseduhub
+license: MIT
+homepage: https://github.com/sprseduhub/hermes-api-balance
+tags: [dashboard, desktop, billing, usage]
+provides_tools: []
+provides_hooks: []
+capabilities: []
+config_schema:
+  venice_api_key: { type: secret, env: VENICE_API_KEY, label: "Venice API key", description: "Optional. Inference key from venice.ai/settings/api" }
+  openrouter_api_key: { type: secret, env: OPENROUTER_API_KEY, label: "OpenRouter API key", description: "Optional. From openrouter.ai/settings/keys" }
+  deepseek_api_key: { type: secret, env: DEEPSEEK_API_KEY, label: "DeepSeek API key", description: "Optional. From platform.deepseek.com/api_keys" }
+  timezone: { type: str, default: "", label: "Time zone", description: "IANA zone (e.g. Europe/London) for when 'used today' resets. Empty = server time." }
+  low_balance_usd: { type: float, default: 1.0, label: "Low balance (USD)", description: "Show 'Low soon' below this balance." }
+  low_percent: { type: int, default: 20, label: "Low balance (%)", description: "Or below this % of the last top-up." }
+  cache_seconds: { type: int, default: 60, label: "Cache (seconds)", description: "Shortest gap between calls to a provider." }
+  default_provider: { type: str, choices: ["", venice, openrouter, deepseek], default: "", label: "Provider", description: "Force one provider. Empty = detect from the running model." }

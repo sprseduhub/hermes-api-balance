@@ -1,0 +1,31 @@
+.apib-grid{display:grid;gap:12px}
+.apib-card{border:1px solid color-mix(in srgb,currentColor 14%,transparent);border-radius:12px;padding:14px 16px;background:color-mix(in srgb,currentColor 3%,transparent);font-size:13px;line-height:1.35;min-width:260px}
+.apib-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:8px}
+.apib-title{font-weight:600;font-size:13px;opacity:.85}
+.apib-badge{display:inline-flex;align-items:center;gap:5px;font-size:11px;padding:2px 8px;border-radius:999px;border:1px solid color-mix(in srgb,currentColor 14%,transparent)}
+.apib-badge i{width:6px;height:6px;border-radius:50%;display:inline-block}
+.apib-live i{background:#22c55e;box-shadow:0 0 0 3px rgba(34,197,94,.18)}
+.apib-off i{background:#ef4444}
+.apib-big{font-size:30px;font-weight:700;letter-spacing:-.5px;font-variant-numeric:tabular-nums}
+.apib-sub{font-size:12px;opacity:.6;margin-bottom:10px}
+.apib-bar{height:5px;border-radius:999px;background:color-mix(in srgb,currentColor 12%,transparent);overflow:hidden}
+.apib-bar>div{height:100%;border-radius:999px;background:#22c55e;transition:width .4s}
+.apib-low .apib-bar>div{background:#f59e0b}
+.apib-row{display:flex;justify-content:space-between;align-items:center;margin-top:8px;font-size:12px;font-variant-numeric:tabular-nums}
+.apib-row b{font-weight:600}
+.apib-muted{opacity:.6}
+.apib-foot{display:flex;justify-content:space-between;align-items:center;margin-top:12px;padding-top:10px;border-top:1px solid color-mix(in srgb,currentColor 10%,transparent);font-size:11px;opacity:.85}
+.apib-btn{font:inherit;font-size:11px;padding:3px 10px;border-radius:7px;cursor:pointer;color:inherit;background:transparent;border:1px solid color-mix(in srgb,currentColor 20%,transparent)}
+.apib-btn:hover{background:color-mix(in srgb,currentColor 8%,transparent)}
+.apib-btn:disabled{opacity:.5;cursor:default}
+.apib-tag{font-style:normal;font-size:10px;font-weight:600;padding:1px 6px;margin-right:6px;border-radius:999px;color:#b45309;background:rgba(245,158,11,.16)}
+.apib-pillwrap{position:relative;display:inline-flex;margin-right:6px}
+.apib-pill{display:inline-flex;align-items:center;gap:6px;font:inherit;font-size:12px;font-variant-numeric:tabular-nums;color:inherit;cursor:pointer;padding:3px 10px;border-radius:999px;background:transparent;border:1px solid color-mix(in srgb,currentColor 16%,transparent);white-space:nowrap}
+.apib-pill:hover{background:color-mix(in srgb,currentColor 7%,transparent)}
+.apib-pill .apib-tag{margin:0 0 0 2px}
+.apib-dot-on,.apib-dot-off{width:6px;height:6px;border-radius:50%;display:inline-block}
+.apib-dot-on{background:#22c55e}.apib-dot-off{background:#ef4444}
+.apib-pill.apib-low .apib-dot-on{background:#f59e0b}
+.apib-pop{position:absolute;right:0;top:calc(100% + 8px);z-index:60;width:300px;border-radius:12px;background:var(--background,Canvas);color:var(--foreground,CanvasText);box-shadow:0 10px 30px rgba(0,0,0,.25)}
+.apib-pop .apib-card{background:transparent}
+@media (max-width:640px){.apib-pill{font-size:11px;padding:2px 8px}.apib-pop{width:280px;right:-40px}}
